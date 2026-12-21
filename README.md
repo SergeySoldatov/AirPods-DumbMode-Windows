@@ -4,7 +4,7 @@
 
 Утилита переводит **AirPods Pro (1 / 2 / 3)** в «простой» режим на Windows 10/11: отключает автопаузу, приглушение звука при разговоре, реакцию на кивки головой и случайные нажатия на сенсорные ножки.
 
-Работает напрямую по закрытому протоколу Apple AACP (L2CAP PSM `0x1001`) поверх открытого драйвера ядра [will-ch-h/l2cap-windowsdriver](https://github.com "GitHub will-ch-h l2cap-windowsdriver") с использованием спецификаций пакетов [librepods](https://github.com "GitHub kavishdevar librepods").
+Работает напрямую по закрытому протоколу Apple AACP (L2CAP PSM `0x1001`) поверх открытого драйвера ядра [will-ch-h/l2cap-windowsdriver](https://github.com/will-ch-h/l2cap-windowsdriver) с использованием спецификаций пакетов [librepods](https://github.com/kavishdevar/librepods).
 
 
 ---
